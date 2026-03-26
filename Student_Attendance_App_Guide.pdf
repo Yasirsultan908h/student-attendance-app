@@ -1,0 +1,37 @@
+%PDF-1.4
+1 0 obj`n<< /Type /Catalog /Pages 2 0 R >>`nendobj`n2 0 obj`n<< /Type /Pages /Count 1 /Kids [3 0 R] >>`nendobj`n3 0 obj`n<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>`nendobj`n4 0 obj
+<< /Length 1057 >>
+stream
+BT
+/F1 18 Tf
+50 780 Td
+(Student Attendance App Guide) Tj`n0 -24 Td
+() Tj`n0 -24 Td
+(App location:) Tj`n0 -24 Td
+(C:\Users\DELL\OneDrive\Documents\Codewithme\08_student_attendance_app\attendance_app.py) Tj`n0 -24 Td
+() Tj`n0 -24 Td
+(How to run:) Tj`n0 -24 Td
+(C:\Users\DELL\AppData\Local\Programs\Python\Python314\python.exe C:\Users\DELL\OneDrive\Documents\Codewithme\08_student_attendance_app\attendance_app.py) Tj`n0 -24 Td
+() Tj`n0 -24 Td
+(How to use:) Tj`n0 -24 Td
+(1. Open the app.) Tj`n0 -24 Td
+(2. Go to Dashboard and click Add Demo Data for testing.) Tj`n0 -24 Td
+(3. Use Students tab to add roll number, name, and class.) Tj`n0 -24 Td
+(4. Use Subjects tab to add subjects like Accounts or English.) Tj`n0 -24 Td
+(5. Use Attendance tab to select date, choose subject, load students, and mark Present or Absent.) Tj`n0 -24 Td
+(6. Use Reports tab to view all records and summaries.) Tj`n0 -24 Td
+() Tj`n0 -24 Td
+(Saved data file:) Tj`n0 -24 Td
+(attendance_data.json) Tj`n0 -24 Td
+() Tj`n0 -24 Td
+(Built locally by Codex in your project folder.) Tj`nET
+endstream
+endobj
+5 0 obj`n<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>`nendobj`nxref
+0 6
+0000000000 65535 f 
+0000000009 00000 n `n0000000061 00000 n `n0000000121 00000 n `n0000000250 00000 n `n0000001359 00000 n `ntrailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1432
+%%EOF

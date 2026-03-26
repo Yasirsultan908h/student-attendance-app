@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Attendance App Download Page</title>
+  <style>
+    :root {
+      --bg: #eef3f8;
+      --panel: #ffffff;
+      --text: #132238;
+      --muted: #4f6177;
+      --accent: #0b6efd;
+      --accent-dark: #084298;
+      --border: #d8e2ee;
+      --success: #198754;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #edf4fb 0%, #dbe9f6 100%);
+      color: var(--text);
+    }
+
+    .page {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #132238 0%, #20466f 100%);
+      color: #fff;
+      border-radius: 24px;
+      padding: 32px;
+      box-shadow: 0 20px 45px rgba(19, 34, 56, 0.2);
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 2.2rem;
+    }
+
+    .hero p {
+      margin: 0;
+      max-width: 760px;
+      line-height: 1.6;
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    .hero .meta {
+      margin-top: 16px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 8px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 18px;
+      margin-top: 24px;
+    }
+
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 22px;
+      box-shadow: 0 14px 28px rgba(40, 63, 92, 0.08);
+    }
+
+    .card h2 {
+      margin: 0 0 10px;
+      font-size: 1.25rem;
+    }
+
+    .card p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .button {
+      display: inline-block;
+      text-decoration: none;
+      background: var(--accent);
+      color: #fff;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      transition: background 0.2s ease;
+    }
+
+    .button:hover {
+      background: var(--accent-dark);
+    }
+
+    .button.secondary {
+      background: var(--success);
+    }
+
+    .info {
+      margin-top: 28px;
+      background: rgba(255, 255, 255, 0.86);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px;
+    }
+
+    .info h3 {
+      margin-top: 0;
+    }
+
+    .info ul {
+      margin: 12px 0 0;
+      padding-left: 18px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    code {
+      background: #eef4fb;
+      padding: 2px 6px;
+      border-radius: 6px;
+      color: #0b3d91;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <h1>Student Attendance App</h1>
+      <p>
+        Local download page for the branded attendance app built for Yasir Sultan.
+        Use the installer for the easiest setup, or download the portable app directly.
+      </p>
+      <div class="meta">
+        <span class="pill">Owner: Yasir Sultan</span>
+        <span class="pill">Platform: Windows Desktop</span>
+        <span class="pill">Roles: Teacher and Student</span>
+      </div>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h2>Installer Version</h2>
+        <p>
+          Best option for normal users. Installs the app and creates a desktop shortcut automatically.
+        </p>
+        <a class="button" href="../installer/dist/StudentAttendanceAppInstaller_Roles.exe" download>
+          Download Installer
+        </a>
+      </article>
+
+      <article class="card">
+        <h2>Portable App</h2>
+        <p>
+          Direct Windows app file. Good if you want to run it without using the installer.
+        </p>
+        <a class="button secondary" href="../dist/StudentAttendanceApp_Roles.exe" download>
+          Download App EXE
+        </a>
+      </article>
+
+      <article class="card">
+        <h2>User Guide PDF</h2>
+        <p>
+          Beginner-friendly guide with the app location, usage steps, and run information.
+        </p>
+        <a class="button" href="../Student_Attendance_App_Guide.pdf" download>
+          Download PDF Guide
+        </a>
+      </article>
+
+      <article class="card">
+        <h2>App Icon</h2>
+        <p>
+          Custom icon file used for the branded app and installer packaging.
+        </p>
+        <a class="button" href="../student_attendance_icon.ico" download>
+          Download Icon
+        </a>
+      </article>
+    </section>
+
+    <section class="info">
+      <h3>Login Details</h3>
+      <ul>
+        <li><strong>Teacher Login</strong>: full edit access for students, subjects, attendance, and app controls.</li>
+        <li><strong>Student Login</strong>: limited access and no edit controls.</li>
+        <li><strong>Teacher Password</strong>: <code>yasir123</code></li>
+      </ul>
+    </section>
+
+    <section class="info">
+      <h3>How To Use This Page</h3>
+      <ul>
+        <li>Open this HTML page in your browser.</li>
+        <li>Click <strong>Download Installer</strong> for the easiest setup.</li>
+        <li>Send the installer file to your friend if they also use Windows.</li>
+        <li>This is a local page on your computer, not a public internet website.</li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
